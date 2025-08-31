@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for( 'static' ,  filename ='css/style.css')}}">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+</head>
+<body>
+
+    <div class="e-commerce">
+
+    <div class="index d-flex flex-row ">
+
+        <div><h1  style="color: rosybrown;" class="mt-3">GrabNGo</h1></div>
+        <div class="men">
+        <ul class="stuf d-flex d-flex-row d-wrap- wrap">
+            <li id="ALL">All</li>
+            <li id="MEN">men</li>
+            <li ID="WOMEN"> women</li>
+            <li ID="ELECTRICAL">electrical</li>
+            <li ID="MEDICAN">medican</li>
+            <li ID = "FOOTWARE">footware</li>
+            
+        </ul>
+
+        </div>
+
+        <div class="icon d-flex d-flex-row">
+            <div class="search-index"><input style="width:400px" type="text" placeholder="search for products"></div>
+            <div class="search"><div class=" square"><i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+            <div class="circle" id="user"><i class="fa-solid fa-user"></i></div>
+            <div class="circle" id="wishlist"><i class="fa-solid fa-heart fa-beat-fade"></i></div>
+            <div class="circle" id="cart"><i class="fa-solid fa-cart-shopping"></i></div>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div class="All hide">
+            <div class="products">   
+                {% for record in data %}
+                    <div class="box d-flex flex-column p-3">
+                <div id="innerbox" class="d-flex flex-column align-items-start justify-content-end border" style="background-image:url('{{record.url}}')" >
+                    <div class="picture">
+                        <div class="rating d-flex flex-row">
+                            <div class="avg m-1">4.7</div>
+                            <div class="d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                            <div class="count m-1">210</div>
+                        </div>
+                    </div>
+                </div>
+                <h5  >{{record.name}}</h5>
+                <p>{{record.details}}</p>
+                <div class="rate d-flex flex-row d-inline m-0 p-0" ><h5>Rs.{{record.price}}</h5> <p style="text-decoration: line-through;"  > Rs.{{record.mrp}}</p></div>
+                    </div>
+                {% endfor %}
+                </div>
+
+        </div>
+
+        <div class="Men hide">
+            <div class="products">   
+                {% for record in cat_data['MEN'] %}
+                    <div class="box d-flex flex-column p-3">
+                <div id="innerbox" class="d-flex flex-column align-items-start justify-content-end border" style="background-image:url('{{record.url}}')" >
+                    <div class="picture">
+                        <div class="rating d-flex flex-row">
+                            <div class="avg m-1">4.7</div>
+                            <div class="d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                            <div class="count m-1">210</div>
+                        </div>
+                    </div>
+                </div>
+                <h5  >{{record.name}}</h5>
+                <p>{{record.details}}</p>
+                <div class="rate d-flex flex-row d-inline m-0 p-0" ><h5>Rs.{{record.price}}</h5> <p style="text-decoration: line-through;"  > Rs.{{record.mrp}}</p></div>
+                    </div>
+                {% endfor %}
+            </div>
+
+            
+            
+
+        </div>
+
+        <div class="Women hide">
+            <div class="products">   
+                {% for record in cat_data['WOMEN'] %}
+                    <div class="box d-flex flex-column p-3">
+                <div id="innerbox" class="d-flex flex-column align-items-start justify-content-end border" style="background-image:url('{{record.url}}')" >
+                    <div class="picture">
+                        <div class="rating d-flex flex-row">
+                            <div class="avg m-1">4.7</div>
+                            <div class="d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                            <div class="count m-1">210</div>
+                        </div>
+                    </div>
+                </div>
+                <h5  >{{record.name}}</h5>
+                <p>{{record.details}}</p>
+                <div class="rate d-flex flex-row d-inline m-0 p-0" ><h5>Rs.{{record.price}}</h5> <p style="text-decoration: line-through;"  > Rs.{{record.mrp}}</p></div>
+                    </div>
+                {% endfor %}
+            </div>
+
+            
+            
+
+        </div>
+
+        <div class="Electrical hide ">
+            <div class="products">   
+                {% for record in cat_data['ELECTRICAL'] %}
+                    <div class="box d-flex flex-column p-3">
+                <div id="innerbox" class="d-flex flex-column align-items-start justify-content-end border" style="background-image:url('{{record.url}}')" >
+                    <div class="picture">
+                        <div class="rating d-flex flex-row">
+                            <div class="avg m-1">4.7</div>
+                            <div class="d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                            <div class="count m-1">210</div>
+                        </div>
+                    </div>
+                </div>
+                <h5  >{{record.name}}</h5>
+                <p>{{record.details}}</p>
+                <div class="rate d-flex flex-row d-inline m-0 p-0" ><h5>Rs.{{record.price}}</h5> <p style="text-decoration: line-through;"  > Rs.{{record.mrp}}</p></div>
+                    </div>
+                {% endfor %}
+            </div>
+
+            
+            
+
+        </div>
+
+        <div class="Medican hide">
+            <div class="products">   
+                {% for record in cat_data['MEDICAN'] %}
+                    <div class="box d-flex flex-column p-3">
+                <div id="innerbox" class="d-flex flex-column align-items-start justify-content-end border" style="background-image:url('{{record.url}}')" >
+                    <div class="picture">
+                        <div class="rating d-flex flex-row">
+                            <div class="avg m-1">4.7</div>
+                            <div class="d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                            <div class="count m-1">210</div>
+                        </div>
+                    </div>
+                </div>
+                <h5  >{{record.name}}</h5>
+                <p>{{record.details}}</p>
+                <div class="rate d-flex flex-row d-inline m-0 p-0" ><h5>Rs.{{record.price}}</h5> <p style="text-decoration: line-through;"  > Rs.{{record.mrp}}</p></div>
+                    </div>
+                {% endfor %}
+            </div>
+
+            
+            
+
+        </div>
+
+        <div class="Footware hide">
+            <div class="products">   
+                {% for record in cat_data['F'] %}
+                    <div class="box d-flex flex-column p-3">
+                <div id="innerbox" class="d-flex flex-column align-items-start justify-content-end border" style="background-image:url('{{record.url}}')" >
+                    <div class="picture">
+                        <div class="rating d-flex flex-row">
+                            <div class="avg m-1">4.7</div>
+                            <div class="d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                            <div class="count m-1">210</div>
+                        </div>
+                    </div>
+                </div>
+                <h5  >{{record.name}}</h5>
+                <p>{{record.details}}</p>
+                <div class="rate d-flex flex-row d-inline m-0 p-0" ><h5>Rs.{{record.price}}</h5> <p style="text-decoration: line-through;"  > Rs.{{record.mrp}}</p></div>
+                    </div>
+                {% endfor %}
+            </div>
+
+            
+            
+
+        </div>
+
+        
+
+    </div>
+
+    <div class="container-2">
+
+
+        <form>
+            <div class="sign d-flex flex-column hide">
+                <h4 style="color:red">Login or Sign Up</h4>
+        
+                <!-- Username Input -->
+                <div id="lname" class="d-flex flex-column justify-content-center align-items-center">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Username" name="username" required>
+                    <p class="user-warning hide pt-0" style="color: red;">You must enter the username</p>
+                </div>
+        
+                <!-- Password Input -->
+                <div id="password" class="d-flex flex-column align-items-center">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Password" name="password" required>
+                    <p class="password-warning hide pt-0" style="color: red;">You must enter the user password</p>
+                </div>
+        
+                <!-- Terms & Submit -->
+                <div class="d-flex justify-content-center flex-column">
+                    <p>By continuing, I agree to the <a href="#">Terms & Privacy Policy</a></p>
+                    <button id="button" type="submit" class="btn-primary">Submit</button>
+                </div>
+            </div>
+        </form>
+        
+
+        <div class="loginn hide">
+            <h3>PLEASE LOG IN</h3>
+            <P>Login to view items in your wishlist</P>
+            <div id="innerbox" style="background-size: cover;  background-image: url('https://th.bing.com/th/id/R.87e87fa8cb1c4d332a64470d5c3acd89?rik=vuWahGaWKYN5CQ&riu=http%3a%2f%2fdli-eduventure.um.ac.id%2fassets%2fimg%2flogin.png&ehk=hPJNQY6rdxBzsCPJa9ahwTJgf6KEPNQdNr1lfqo1NTk%3d&risl=&pid=ImgRaw&r=0')"></div>
+            <button class="btnn btn-success mt-5">login</button>
+        </div>
+
+        <div class="wishlistitems hide">
+
+           <div class="wishempty hide d-flex flex-column">
+             
+                <h4 style="color:pink">there is no items <p>0</p>>sent in this wish list .  please add  items by clicking below button</h5>
+                <button id="wishbtn" class="btn-warning mt-5">add items to cart</button>
+             </div>
+        
+
+            <div class ="wishcontain hide">
+
+
+            </div>
+        </div>
+
+        <div class="Cart hide mt-5 d-flex flex-column justify-content-center">
+
+        
+
+        <div class="empty hide d-flex flex-column flex-content-center align-items-center">
+            <div id="innerbox" class="" style="background-size:cover ; background-image:url('https://cdn3.vectorstock.com/i/1000x1000/62/87/flat-design-shopping-cart-vector-13576287.jpg');"></div>
+            <h3 id="id" clsss="mt-5">your cart is empty</h3>
+            <p>endhuku ra vastharu dabbulu lekunda . Ponndi yedhyyna <br> pani chesukuni randhi.</p>
+            <button id="cartbtn" class="btn-warning">add items to cart</button>
+        </div>
+
+        <div class="orders hide">
+
+           <div class="cartcontain">
+                    <hr style="border: 1px solid black; width: 100vw;">
+                    
+           </div>
+
+           <div style="border-left: 1px solid black; height:100%; margin: 0 20px; margin-top: 10px;"></div>
+
+           <div class="placeorder">
+
+                 <hr style="border: 1px solid black; width: 100vw;">
+
+                 <div id="placeorderimage">
+
+                 </div>
+
+                 <div class="orderdetailes">
+                    <h4 style="color:#930000">Price Details</h4>
+                    <h4 id="mrp" class="d-flex flex-row">Total MRP: <p style="color:#935300">1</p></h4>
+                    <h4 id="discount" class="d-flex flex-row">Discount on MRP:<p style="color:#935300">0</p></h4>
+                    <h4 id="coupon" class="d-flex flex-row">Coupon Discount:<p style="color:#935300">0</p></p>
+                    <h4 id="platformfee" class="d-flex flex-row">Platform Fee: <p style="color:#935300">10</p></h4>
+                    <h4 id="shippingfee" class="d-flex flex-row">Shipping Fee: <p style="color:#935300">10</p></h4>
+                    <h4 id="totalamount" class="d-flex flex-row">Total Amount:<p style="color:#935300">0</p></h4>
+                    <a href="{{url_for('orderdetails')}}"><button class="btn-success">Place Order</button></a>
+                </div>
+                
+
+
+                
+
+           </div>
+
+
+
+          
+
+        </div>
+        
+    </div>
+
+    </div>
+      
+    
+
+    <div class="fullimage hide d-flex flex-row mb-4">
+
+        <div class="imagediv">
+
+
+        </div>
+
+        <div class="detailes d-flex flex-column justify-content-center ml-5">
+            <h2>HERE AND NOW </h2>
+            <P>TARTAN CHECKS PRINTED COTTON SLIM FIT CAUSUAL SHIRTS</P>
+            <div class="rating d-flex flex-row">
+                <div class="avg m-1"> 0 </div>
+                <div class = "d-inline"><i class="fa-regular fa-star m-1 mt-2"></i> | </div>
+                <div class="count m-1"> 0 </div>
+            </div>
+            <hr style="border: 1px solid black; width: 100%;">
+            <div class="cost d-flex flex-row"><h5><h5>Rs.681</h5> <p style="text-decoration: line-through;">  Rs.2199</p><p style="color:red">(76%) OFF</p></div>
+            <P>INCLUSIVE OF ALL TAXES</P>
+
+            <H3>SIZE CHART</H3>
+            <hr style="border: 1px solid black; width: 100%;">
+            <div class="d-flex flex row ml-2">
+            <div class="size">38</div>
+            <div class="size">39</div>
+            <div class="size">40</div>
+            <div class="size">41</div>
+            </div>
+            <div class="addbag  d-flex flex-row mt-5">
+                
+                <div class="d-flex flex-row justify-content-center" id ="add"><div><i class="fa-solid fa-cart-shopping pr-1"></i></div>ADD TO BAG</div>
+                <div CLASS="d-flex flex-row justify-content-center" id="wish"><div><i class="fa-solid fa-heart fa-beat-fade pr-1"></i></div>WISHLIST</div>
+
+                
+                </div>
+             </div>
+            <HR style="color:black"></HR>
+    </div> 
+
+    </div>
+    
+    <footer>
+
+        <div class="footer hide pt-5 pb-5">
+
+            <div class="follow-us-section pt-5 pb-5" id="followUsSection">
+                <div class="container">
+                  <div class="row">
+                    <div class="col-12">
+                      <h1 class="follow-us-section-heading">Follow Us</h1>
+                    </div>
+                    <div class="col-12">
+                      <div class="d-flex flex-row justify-content-center">
+                        <div class="follow-us-icon-container">
+                            <a href="https://x.com/?lang=en-in"><i class="fab fa-twitter icone m-0"></i></a>
+    
+                        </div>
+                        <div class="follow-us-icon-container">
+                            <a href="https://www.instagram.com/"><i class="fab fa-instagram icone m-0"></i></a>
+                        </div>
+                        <div class="follow-us-icon-container">
+                            <a href="https://www.facebook.com/"><i class="fab fa-facebook icone m-0"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <div class="container">
+              <div class="row">
+                <div class="col-12 text-center">
+                  <img
+                    src="https://th.bing.com/th/id/OIP.moXIiZB9aeQCLaqz9J7TWwHaFj?w=247&h=185&c=7&r=0&o=5&dpr=2.2&pid=1.7"
+                    class="food-munch-logo"
+                  />
+                  <h1 class="footer-section-mail-id">GEABNGO.2025@GMAIL.COM</h1>
+                  <p class="footer-section-address">
+                    vijayawada , guntur , pin-522235 , ANDHRA-PRADESH
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
+
+</body>
+</html>

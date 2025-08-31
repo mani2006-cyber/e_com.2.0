@@ -1,0 +1,742 @@
+[
+    {
+        "id": "3",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.m-g9N9m9kR4t5UMmm3RKRQHaJd?w=207&h=264&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's T-Shirt",
+        "mrp": "800",
+        "price": "499",
+        "stock": "120",
+        "details": "Round neck, cotton fabric, available in various prints."
+    },
+    {
+        "id": "4",
+        "category": "Men",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIU8HvKy7ShufXzzfB57Cqf2yvLu2fwla5Wg&s",
+        "name": "Men's Formal Shoes",
+        "mrp": "2500",
+        "price": "1999",
+        "stock": "50",
+        "details": "Leather upper, cushioned sole, black color."
+    },
+    {
+        "id": "5",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.BXPav46zzCT_LQwvXBf4ywHaJf?w=207&h=266&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Watch",
+        "mrp": "5000",
+        "price": "3499",
+        "stock": "30",
+        "details": "Analog display, stainless steel strap, water-resistant."
+    },
+    {
+        "id": "6",
+        "category": "Men",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrX2P6jENjay0fcvEMYGSprIovt3QTI1wShw&s",
+        "name": "Men's Backpack",
+        "mrp": "1800",
+        "price": "1299",
+        "stock": "60",
+        "details": "Water-resistant, multiple compartments, black color."
+    },
+    {
+        "id": "7",
+        "category": "Men",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSocba3JWGOUOrWaosWuFWA5l1zdvrHIixs6w&s",
+        "name": "Men's Sunglasses",
+        "mrp": "1200",
+        "price": "799",
+        "stock": "80",
+        "details": "UV protection, polarized lenses, black frame."
+    },
+    {
+        "id": "9",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.0ARtZ3k4cqBRnZYJK9lipwHaLH?w=204&h=306&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Belt",
+        "mrp": "700",
+        "price": "499",
+        "stock": "90",
+        "details": "Genuine leather, adjustable, black color."
+    },
+    {
+        "id": "10",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.YxJcP4i0_YCRbSGCwiFqZQAAAA?w=166&h=296&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Wallet",
+        "mrp": "1000",
+        "price": "699",
+        "stock": "70",
+        "details": "Leather material, multiple card slots, black color."
+    },
+    {
+        "id": "11",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.SOEGvbqpVsVE3jrqSztOTAHaHa?w=207&h=207&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Sweatshirt",
+        "mrp": "1800",
+        "price": "1299",
+        "stock": "55",
+        "details": "Hooded, fleece lining, available in gray and black."
+    },
+    {
+        "id": "12",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.ZOFCiVn7rZV6g7mXzvVM3AHaLH?w=207&h=305&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Track Pants",
+        "mrp": "1200",
+        "price": "899",
+        "stock": "65",
+        "details": "Elastic waistband, polyester fabric, black color."
+    },
+    {
+        "id": "13",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.GycdyjLJhBVBVdSxJMXTCAHaF7?w=188&h=150&c=6&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Perfume",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "45",
+        "details": "Long-lasting fragrance, 100ml, woody notes."
+    },
+    {
+        "id": "14",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.YSgNolo4vuupVT9co2khngHaJ4?w=207&h=276&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Gym Gloves",
+        "mrp": "600",
+        "price": "399",
+        "stock": "85",
+        "details": "Non-slip grip, breathable material, black color."
+    },
+    {
+        "id": "15",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIF.deuibL0DlDMpZYUwJhdFqA?w=207&h=284&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Cap",
+        "mrp": "500",
+        "price": "299",
+        "stock": "95",
+        "details": "Adjustable strap, cotton fabric, black color."
+    },
+    {
+        "id": "16",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.euUBq7XhEbrKVHHpDt6xXAHaLH?w=204&h=306&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Kurti",
+        "mrp": "1200",
+        "price": "799",
+        "stock": "100",
+        "details": "Cotton fabric, embroidered design, available in multiple colors."
+    },
+    {
+        "id": "17",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.wo6Qd2_SW0LxekFlhJ-dhwHaJ4?w=207&h=276&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Handbag",
+        "mrp": "2000",
+        "price": "1499",
+        "stock": "60",
+        "details": "Leather material, multiple compartments, black color."
+    },
+    {
+        "id": "18",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.v0BC7wulsY7mk73xqf1QhAHaJ6?w=207&h=277&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Earrings",
+        "mrp": "800",
+        "price": "499",
+        "stock": "120",
+        "details": "Gold-plated, stud design, lightweight."
+    },
+    {
+        "id": "19",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.VOB_2CiLZ6FSNWDMMGdQKAHaLe?w=200&h=311&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Sandals",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "80",
+        "details": "Flat sole, synthetic material, available in multiple colors."
+    },
+    {
+        "id": "20",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.2RsFeyEsY7sjFQZlO-6DfwHaLu?w=198&h=314&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Dress",
+        "mrp": "2500",
+        "price": "1999",
+        "stock": "50",
+        "details": "A-line design, floral print, polyester fabric."
+    },
+    {
+        "id": "21",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.YhaRAEUBiPKwqyp4YGAdQgAAAA?w=166&h=289&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Watch",
+        "mrp": "3000",
+        "price": "2499",
+        "stock": "40",
+        "details": "Rose gold strap, analog display, water-resistant."
+    },
+    {
+        "id": "22",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.sHEs8-cozcVxq7hOdJGsLwHaLG?w=204&h=305&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Scarf",
+        "mrp": "500",
+        "price": "299",
+        "stock": "90",
+        "details": "Silk material, floral print, available in multiple colors."
+    },
+    {
+        "id": "23",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.eyCsv5g8vuyvB6k4no57cAAAAA?w=207&h=259&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Sunglasses",
+        "mrp": "1200",
+        "price": "799",
+        "stock": "70",
+        "details": "UV protection, cat-eye design, black frame."
+    },
+    {
+        "id": "24",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.Z2-bAAaRz3CpAmZqTr3WiAHaJ4?w=207&h=276&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Leggings",
+        "mrp": "800",
+        "price": "499",
+        "stock": "110",
+        "details": "High-waist, stretchable fabric, black color."
+    },
+    {
+        "id": "25",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.1h1OwBjvi3qorRjGtkmCMgHaJB?w=207&h=252&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Perfume",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "45",
+        "details": "Floral fragrance, 100ml, long-lasting."
+    },
+    {
+        "id": "26",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.jyx6CBzmyLcGmgHuF6_AVgHaJ4?w=207&h=276&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Jacket",
+        "mrp": "2200",
+        "price": "1799",
+        "stock": "55",
+        "details": "Quilted design, lightweight, available in black and pink."
+    },
+    {
+        "id": "27",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.B05oPeFj3AHHsOOZW3d7cgHaKr?w=207&h=298&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Necklace",
+        "mrp": "1800",
+        "price": "1299",
+        "stock": "65",
+        "details": "Silver-plated, pendant design, elegant look."
+    },
+    {
+        "id": "28",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.4D5e4fL-SpQbRYAPVJFVuAHaKL?w=207&h=285&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Tops",
+        "mrp": "700",
+        "price": "499",
+        "stock": "85",
+        "details": "Sleeveless, cotton fabric, available in multiple colors."
+    },
+    {
+        "id": "29",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.XAZMRqDt4d-8eFEPJa6REQHaNK?w=187&h=333&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Skirt",
+        "mrp": "1200",
+        "price": "899",
+        "stock": "60",
+        "details": "A-line design, floral print, polyester fabric."
+    },
+    {
+        "id": "30",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.Tn_43Ek3mB6sdW95XFpAxAHaJ2?w=207&h=276&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Heels",
+        "mrp": "2000",
+        "price": "1499",
+        "stock": "50",
+        "details": "Stiletto design, synthetic material, black color."
+    },
+    {
+        "id": "31",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.DYg18Z_IRt0tnIhYTzfGjQHaE8?w=252&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Digital Thermometer",
+        "mrp": "500",
+        "price": "299",
+        "stock": "200",
+        "details": "Fast and accurate readings, waterproof design."
+    },
+    {
+        "id": "32",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.Ofrsv6vn_Binf3au_oCZgQHaFi?w=225&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Blood Pressure Monitor",
+        "mrp": "2500",
+        "price": "1999",
+        "stock": "100",
+        "details": "Automatic, LCD display, adjustable cuff."
+    },
+    {
+        "id": "33",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.A6x5HVpIgtkxCR-tkcYL4AHaFj?w=239&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Oximeter",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "150",
+        "details": "Measures SpO2 and pulse rate, portable design."
+    },
+    {
+        "id": "34",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.rnLAWPeXzLoN6FXaPsJ5mgHaFj?w=238&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "First Aid Kit",
+        "mrp": "800",
+        "price": "499",
+        "stock": "120",
+        "details": "Includes bandages, antiseptic wipes, and more."
+    },
+    {
+        "id": "35",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.X_L-nvDT0RNJniZG48FltgHaE8?w=268&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Nebulizer",
+        "mrp": "3000",
+        "price": "2499",
+        "stock": "80",
+        "details": "Portable, easy to use, for asthma patients."
+    },
+    {
+        "id": "36",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.y2eS93NcuZglaPxW9xMK7QHaFv?w=235&h=183&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Glucometer",
+        "mrp": "1200",
+        "price": "899",
+        "stock": "90",
+        "details": "Accurate blood sugar monitoring, includes test strips."
+    },
+    {
+        "id": "37",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.NkpOurT1WkoaJcQnd2OHKQHaEs?w=299&h=191&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Orthopedic Pillow",
+        "mrp": "1000",
+        "price": "699",
+        "stock": "70",
+        "details": "Ergonomic design, provides neck support."
+    },
+    {
+        "id": "38",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.v9H_HbWSO4XY0vOMnoKP6wHaDc?w=308&h=162&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Knee Brace",
+        "mrp": "700",
+        "price": "499",
+        "stock": "110",
+        "details": "Adjustable, provides support and stability."
+    },
+    {
+        "id": "39",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.bW55vaaKLnZNyOOCnbc-ZgHaGE?w=202&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Compression Socks",
+        "mrp": "500",
+        "price": "299",
+        "stock": "130",
+        "details": "Improves blood circulation, available in multiple sizes."
+    },
+    {
+        "id": "40",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.UrugtvjjCBgV0h_Ps2I45AHaEf?w=272&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Hot Water Bag",
+        "mrp": "400",
+        "price": "249",
+        "stock": "140",
+        "details": "Relieves pain, available in 2L capacity."
+    },
+    {
+        "id": "41",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.zm2KbS6FUhARYTh4IyAfRwAAAA?w=188&h=199&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Steam Inhaler",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "60",
+        "details": "Provides relief from cold and congestion."
+    },
+    {
+        "id": "42",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.X4C15I9iJhClFw8Eq2aUtwHaFR?w=285&h=203&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Walking Stick",
+        "mrp": "600",
+        "price": "399",
+        "stock": "90",
+        "details": "Adjustable height, non-slip grip."
+    },
+    {
+        "id": "43",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.pK7R6IUBfna-RWo9TMO36gHaFi?w=223&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Massage Gun",
+        "mrp": "4000",
+        "price": "3499",
+        "stock": "50",
+        "details": "Deep tissue massage, portable design."
+    },
+    {
+        "id": "44",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.cmOJfe5EXzwwac_Ve3du6wHaFc?w=262&h=193&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Wheelchair",
+        "mrp": "8000",
+        "price": "6999",
+        "stock": "30",
+        "details": "Foldable, lightweight, easy to transport."
+    },
+    {
+        "id": "45",
+        "category": "Medican",
+        "url": "https://th.bing.com/th/id/OIP.s5i0UayeV_bSBB2FQdv61QAAAA?w=253&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Stethoscope",
+        "mrp": "1200",
+        "price": "899",
+        "stock": "80",
+        "details": "Dual-head, high-quality acoustic performance."
+    },
+    {
+        "id": "61",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP._3g-NfUWUANjONW67O8G2AHaHa?w=169&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Bluetooth Speaker",
+        "mrp": "2000",
+        "price": "1499",
+        "stock": "100",
+        "details": "Portable, 10W output, available in black and blue."
+    },
+    {
+        "id": "62",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.amVmXsAHG6vVqQfX4nvLeAHaFc?w=229&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Smart Bulb",
+        "mrp": "800",
+        "price": "499",
+        "stock": "150",
+        "details": "Wi-Fi enabled, adjustable brightness, compatible with Alexa."
+    },
+    {
+        "id": "63",
+        "category": "Electrical",
+        "url": "https://ts4.mm.bing.net/th?id=OIP.cPfSdxn_F-TMeBimNu754gHaFi&pid=15.1",
+        "name": "Electric Kettle",
+        "mrp": "1200",
+        "price": "799",
+        "stock": "120",
+        "details": "1.5L capacity, automatic shut-off, stainless steel."
+    },
+    {
+        "id": "64",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.r_qnyOWgY9iJejjrfOp5pwHaF7?w=304&h=192&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Air Purifier",
+        "mrp": "8000",
+        "price": "6999",
+        "stock": "50",
+        "details": "HEPA filter, 3-stage purification, covers 300 sq. ft."
+    },
+    {
+        "id": "65",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th?q=Galvanized+Steel+Wire&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Induction Cooktop",
+        "mrp": "2500",
+        "price": "1999",
+        "stock": "80",
+        "details": "2000W power, touch control, available in black."
+    },
+    {
+        "id": "66",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.z3iDdEp5_zUMrGSBlde0TwHaFc?w=262&h=185&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Power Bank",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "200",
+        "details": "20000mAh capacity, dual USB ports, fast charging."
+    },
+    {
+        "id": "67",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.vNmwf92QlnMPNiymCirZKQHaHa?w=181&h=181&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Electric Fan",
+        "mrp": "1800",
+        "price": "1299",
+        "stock": "90",
+        "details": "3-speed settings, oscillating, 16-inch blade."
+    },
+    {
+        "id": "68",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.nVhfHMNWFT4QgAy1LY8A1AHaHj?w=178&h=182&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Smart Plug",
+        "mrp": "600",
+        "price": "399",
+        "stock": "150",
+        "details": "Wi-Fi enabled, compatible with Alexa and Google Assistant."
+    },
+    {
+        "id": "69",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.X1TaRiovQQMd72xUn2-iJwHaEL?w=321&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Hair Dryer",
+        "mrp": "1200",
+        "price": "799",
+        "stock": "110",
+        "details": "2000W power, 3 heat settings, foldable handle."
+    },
+    {
+        "id": "70",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.9aCJX1doVywhMX-8fVPEDAHaE8?w=276&h=185&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Electric Iron",
+        "mrp": "800",
+        "price": "499",
+        "stock": "130",
+        "details": "Non-stick soleplate, adjustable temperature control."
+    },
+    {
+        "id": "71",
+        "category": "Electrical",
+        "url": "https://ts2.mm.bing.net/th?id=OIP.4I0heDCUGEYSTLXelzHopAAAAA&pid=15.1",
+        "name": "Smart Watch",
+        "mrp": "5000",
+        "price": "3499",
+        "stock": "70",
+        "details": "Heart rate monitor, waterproof, compatible with Android and iOS."
+    },
+    {
+        "id": "72",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th?q=Fluorescent+Lighting+Bulb&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Robot Vacuum Cleaner",
+        "mrp": "15000",
+        "price": "12999",
+        "stock": "40",
+        "details": "Wi-Fi enabled, automatic charging, covers 1500 sq. ft."
+    },
+    {
+        "id": "73",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.qVvelRR7_YjgsXpqJ0A_-QHaJR?w=157&h=196&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Electric Toothbrush",
+        "mrp": "1200",
+        "price": "899",
+        "stock": "90",
+        "details": "2-minute timer, rechargeable, includes 2 brush heads."
+    },
+    {
+        "id": "74",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.Z5FoIuVSGcwdrNLjoAQEswHaE8?w=272&h=181&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "LED Strip Lights",
+        "mrp": "800",
+        "price": "499",
+        "stock": "120",
+        "details": "RGB color, adhesive backing, remote control."
+    },
+    {
+        "id": "75",
+        "category": "Electrical",
+        "url": "https://th.bing.com/th/id/OIP.QinyLml7YZZ-8w9XL4qqDwHaFs?w=235&h=181&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Electric Shaver",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "80",
+        "details": "Rechargeable, waterproof, includes trimmer."
+    },
+    {
+        "id": "46",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.xiLk6II7SS7bLC-CXwSykwHaE8?w=283&h=189&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Sports Shoes",
+        "mrp": "2500",
+        "price": "1999",
+        "stock": "100",
+        "details": "Lightweight, cushioned sole, available in black and blue."
+    },
+    {
+        "id": "47",
+        "category": "F",
+        "url": "https://th.bing.com/th?q=Air+Max+Shoes&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Women's Sneakers",
+        "mrp": "2000",
+        "price": "1499",
+        "stock": "80",
+        "details": "Breathable fabric, lace-up design, white color."
+    },
+    {
+        "id": "48",
+        "category": "F",
+        "url": "https://th.bing.com/th?q=Business+Casual+Shoes&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Men's Sandals",
+        "mrp": "1200",
+        "price": "799",
+        "stock": "120",
+        "details": "Synthetic material, cushioned footbed, black color."
+    },
+    {
+        "id": "49",
+        "category": "F",
+        "url": "https://th.bing.com/th?q=Men%27s+Walking+Shoes&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Women's Flats",
+        "mrp": "1000",
+        "price": "699",
+        "stock": "90",
+        "details": "Comfortable, slip-on design, available in multiple colors."
+    },
+    {
+        "id": "50",
+        "category": "F",
+        "url": "https://th.bing.com/th?q=Jordan+1+Shoes&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Men's Loafers",
+        "mrp": "1800",
+        "price": "1299",
+        "stock": "70",
+        "details": "Leather upper, cushioned sole, brown color."
+    },
+    {
+        "id": "51",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.lnihWEAPwTGVdapfJxbOLwHaHx?w=175&h=184&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Heels",
+        "mrp": "2000",
+        "price": "1499",
+        "stock": "60",
+        "details": "Stiletto design, synthetic material, black color."
+    },
+    {
+        "id": "52",
+        "category": "F",
+        "url": "https://ts3.mm.bing.net/th?id=OIP.6JGCcgoDGSB-svZiIFzYaQHaHa&pid=15.1",
+        "name": "Men's Formal Shoes",
+        "mrp": "2500",
+        "price": "1999",
+        "stock": "50",
+        "details": "Leather upper, cushioned sole, black color."
+    },
+    {
+        "id": "53",
+        "category": "F",
+        "url": "https://ts1.mm.bing.net/th?id=OIP.hEsczctv6xnH7JKGoWo6JQHaHa&pid=15.1",
+        "name": "Women's Wedges",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "85",
+        "details": "Comfortable, slip-on design, available in multiple colors."
+    },
+    {
+        "id": "54",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.XZ0TyyhepzuwUxjmxfLyVwHaE7?w=259&h=180&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Flip Flops",
+        "mrp": "500",
+        "price": "299",
+        "stock": "150",
+        "details": "Rubber material, cushioned footbed, black color."
+    },
+    {
+        "id": "55",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.8jd_dU8LX9FJEALOGc4v7wAAAA?w=268&h=191&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Sports Shoes",
+        "mrp": "2200",
+        "price": "1799",
+        "stock": "75",
+        "details": "Lightweight, cushioned sole, available in pink and gray."
+    },
+    {
+        "id": "56",
+        "category": "F",
+        "url": "https://th.bing.com/th?q=Indoor%2fOutdoor+Slippers&w=120&h=120&c=1&rs=1&qlt=90&cb=1&dpr=2.2&pid=InlineBlock&mkt=en-IN&cc=IN&setlang=en&adlt=strict&t=1&mw=247",
+        "name": "Men's Boots",
+        "mrp": "3000",
+        "price": "2499",
+        "stock": "40",
+        "details": "Leather upper, waterproof, black color."
+    },
+    {
+        "id": "57",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.7M2bdiARykYzNMxhVPAgIAHaGn?w=204&h=182&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Sandals",
+        "mrp": "1500",
+        "price": "999",
+        "stock": "80",
+        "details": "Flat sole, synthetic material, available in multiple colors."
+    },
+    {
+        "id": "58",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.ZAg8Gl2oQ1ESJKXCvGBS-gHaHa?w=181&h=182&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Running Shoes",
+        "mrp": "2800",
+        "price": "2299",
+        "stock": "65",
+        "details": "Breathable mesh, cushioned sole, black and red color."
+    },
+    {
+        "id": "59",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.FYInI0xrbxYxQ22oVnhTpQHaFJ?w=264&h=183&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Women's Loafers",
+        "mrp": "1200",
+        "price": "899",
+        "stock": "90",
+        "details": "Leather upper, cushioned sole, brown color."
+    },
+    {
+        "id": "60",
+        "category": "F",
+        "url": "https://th.bing.com/th/id/OIP.bQotU0DJj0JWz_BxrKMzsgHaHZ?w=217&h=216&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "Men's Casual Shoes",
+        "mrp": "2000",
+        "price": "1499",
+        "stock": "70",
+        "details": "Synthetic material, cushioned sole, black color."
+    },
+    {
+        "id": "1",
+        "category": "Women",
+        "url": "https://th.bing.com/th/id/OIP.W9izqQLc82cibjvxxWSUTAHaD0?w=334&h=179&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "new style",
+        "mrp": "4567",
+        "price": "1007",
+        "stcok": "35",
+        "details": "Brand Logo Printed Polo Collar Pure Cotton"
+    },
+    {
+        "id": "2",
+        "category": "Men",
+        "url": "https://th.bing.com/th/id/OIP.W9izqQLc82cibjvxxWSUTAHaD0?w=334&h=179&c=7&r=0&o=5&dpr=2.2&pid=1.7",
+        "name": "fgvc",
+        "mrp": "4567",
+        "price": "1007",
+        "stcok": "35",
+        "details": "Brand Logo Printed Polo Collar Pure Cotton"
+    }
+]

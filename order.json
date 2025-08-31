@@ -1,0 +1,50 @@
+[
+    {
+        "username": "456",
+        "phone": "3456",
+        "pin": "567",
+        "address": "gghj",
+        "state": "567",
+        "status": "confirmed"
+    },
+    {
+        "username": "MANI",
+        "phone": "06305041947",
+        "pin": "345",
+        "address": "sd",
+        "state": "dff",
+        "status": "confirmed"
+    },
+    {
+        "username": "XXSCD",
+        "phone": "123",
+        "pin": "3134",
+        "address": "SXASDFEWSD",
+        "state": "DEWFWED",
+        "status": "confirmed"
+    },
+    {
+        "username": "satya sai",
+        "phone": "9553925730",
+        "pin": "521185",
+        "address": "VIT-AP University amaravathi",
+        "state": "AP",
+        "status": "confirmed"
+    },
+    {
+        "username": "satya sai",
+        "phone": "9553925730",
+        "pin": "521185",
+        "address": "VIT-AP University amaravathi",
+        "state": "AP",
+        "status": "pending"
+    },
+    {
+        "username": "kiran",
+        "phone": "9553925730",
+        "pin": "521185",
+        "address": "VIT-AP University amaravathi",
+        "state": "AP",
+        "status": "canceled"
+    }
+]

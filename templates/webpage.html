@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            background-color: bisque;
+            gap: 100px;
+            padding-top:250px;
+        }
+        .admin , .user{
+             
+            display: inline;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            width: 300px;
+            height: 70px;
+            border: 2px solid black;
+            padding: 3px;
+            background-color: aliceblue;
+
+        }
+        .admin:hover , .user:hover{
+                background-color: aqua;
+            }
+        .log1{
+            width: 100px;
+            height: 70px;
+            
+            background-image: url('https://c8.alamy.com/comp/R5YAMD/gear-and-the-word-admin-3d-illustration-R5YAMD.jpg');
+            background-size: cover; /* Ensures the image covers the entire background */
+            background-position: center; /* Centers the image */
+            background-repeat: no-repeat; /* Prevents the image from repeating */
+            margin-right:20px ;
+        }
+
+        .log2{
+            width: 100px;
+            height: 70px;
+            
+            background-image: url('https://ts2.mm.bing.net/th?id=OIP.t6338OygJjSsULRojIrCsAHaHa&pid=15.1');
+            background-size: cover; /* Ensures the image covers the entire background */
+            background-position: center; /* Centers the image */
+            background-repeat: no-repeat; /* Prevents the image from repeating */
+            margin-right:20px ;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="admin">
+        <div class="log1">
+
+        </div>
+        <a href="{{ url_for('admin') }}"><h1>ADMIN</h1></a>
+    </div>
+    <div class="user">
+        <div class="log2">
+
+        </div>
+        <a href="{{ url_for('index') }}"><h1>USER</h1></a>
+    </div>
+
+    
+</body>
+</html>

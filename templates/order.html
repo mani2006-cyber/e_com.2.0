@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .form{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-top :200PX
+    
+}
+form{
+    
+    background-color:#FF8F00;
+    width : 25rem;
+    height:30rem;
+    align-content:center;
+    padding-left :50px;
+    
+}
+.contactform{
+    display: flex;
+    flex-direction: column; 
+    gap:10PX;
+
+}
+.contactform{
+    color:RED;
+    margin-bottom:10PX
+}
+#detailes{
+    width:300PX;
+}
+    </style>
+</head>
+<body>
+    
+    <div class="form">
+
+    <form action="{{url_for('details')}}" method="post">
+
+        <h1>contact detailes</h1>
+
+        <div class="contactform">
+            <label for="name">username</label>
+            <input type="text" name="name" id="detailes" placeholder="enter your username" required>
+        </div>
+
+        <div class="contactform">
+            <label for="">phone number</label>
+            <input type="number" name="phone" id="detailes" placeholder="enter your phone number" required>
+        </div>
+
+
+        <div class="contactform">
+
+            <label for="pincode">pin code</label>
+            <input type="number" name="pincode"  id="detailes" placeholder="pincode" required>
+            <label for="address">address</label>
+            <input type="text" name="address" placeholder="enter your location address " id="detailes" required>
+
+        </div>
+
+        <div class="contactform">
+            <label for="state"></label>
+            <input type="text" name="state" id="detailes"  placeholder="enter your state" required>
+        </div>
+
+        <button type="button" onclick="history.back()">Cancel</button>
+    
+       <button type="submit">placeorder</button>
+
+    </form>
+ 
+    </div>
+</body>
+</html>
