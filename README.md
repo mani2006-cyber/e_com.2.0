@@ -1,4 +1,4 @@
-<img width="1837" height="910" alt="image" src="https://github.com/user-attachments/assets/a9e9e1cb-1d96-4850-92c4-1c975a224550" />This is my updated e-commerce website.
+This is my updated e-commerce website.
 
 It not connect to the any external feids like mongodb , sql .... , Every  present in this folder in the foramtes of  .json
 
